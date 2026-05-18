@@ -1,0 +1,20 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <!-- "A" built from coordinate axes meeting at an apex (navigation: heading) -->
+  <line x1="30" y1="174" x2="100" y2="30" stroke="#e8e4d8" stroke-width="3" stroke-linecap="square"/>
+  <line x1="100" y1="30" x2="170" y2="174" stroke="#e8e4d8" stroke-width="3" stroke-linecap="square"/>
+
+  <!-- baseline (x-axis) -->
+  <line x1="20" y1="174" x2="180" y2="174" stroke="#e8e4d8" stroke-width="1.5"/>
+
+  <!-- crossbar = accreting margin trend (rising) -->
+  <line x1="62" y1="120" x2="138" y2="100" stroke="#d4a857" stroke-width="3" stroke-linecap="square"/>
+  <polygon points="138,100 130,99 134,108" fill="#d4a857"/>
+
+  <!-- apex marker -->
+  <polygon points="100,16 94,30 106,30" fill="#e8e4d8"/>
+
+  <!-- tick marks along baseline -->
+  <line x1="60" y1="170" x2="60" y2="178" stroke="#e8e4d8" stroke-width="1.5"/>
+  <line x1="100" y1="170" x2="100" y2="178" stroke="#e8e4d8" stroke-width="1.5"/>
+  <line x1="140" y1="170" x2="140" y2="178" stroke="#e8e4d8" stroke-width="1.5"/>
+</svg>

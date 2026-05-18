@@ -1,0 +1,21 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <!-- accretion arc: NE quadrant grows outward from the cross -->
+  <path d="M 100 38 A 62 62 0 0 1 162 100" stroke="#d4a857" stroke-width="6" stroke-linecap="square"/>
+  <path d="M 100 22 A 78 78 0 0 1 178 100" stroke="#d4a857" stroke-width="2" stroke-linecap="square" opacity="0.5"/>
+
+  <!-- crosshair / axes -->
+  <line x1="100" y1="14" x2="100" y2="186" stroke="#e8e4d8" stroke-width="2"/>
+  <line x1="14" y1="100" x2="186" y2="100" stroke="#e8e4d8" stroke-width="2"/>
+
+  <!-- north needle -->
+  <polygon points="100,14 94,28 106,28" fill="#e8e4d8"/>
+
+  <!-- tick marks -->
+  <line x1="96" y1="50" x2="104" y2="50" stroke="#e8e4d8" stroke-width="2"/>
+  <line x1="96" y1="150" x2="104" y2="150" stroke="#e8e4d8" stroke-width="2"/>
+  <line x1="50" y1="96" x2="50" y2="104" stroke="#e8e4d8" stroke-width="2"/>
+  <line x1="150" y1="96" x2="150" y2="104" stroke="#e8e4d8" stroke-width="2"/>
+
+  <!-- center -->
+  <circle cx="100" cy="100" r="3" fill="#e8e4d8"/>
+</svg>

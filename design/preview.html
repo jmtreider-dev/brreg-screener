@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>axis — logo concepts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #0a0a0a;
+    color: #ccc;
+    font-family: 'IBM Plex Mono', 'Courier New', monospace;
+    padding: 48px 32px;
+    min-height: 100vh;
+  }
+  h1 { font-weight: 400; font-size: 14px; color: #888; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 8px; }
+  .sub { font-size: 12px; color: #555; margin-bottom: 48px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; max-width: 1200px; }
+  .card { background: #111; border: 1px solid #1f1f1f; padding: 32px 24px; }
+  .mark { display: flex; align-items: center; justify-content: center; padding: 16px 0 24px; }
+  .mark svg { width: 140px; height: 140px; }
+  .row { display: flex; align-items: center; gap: 16px; padding-top: 24px; border-top: 1px solid #1f1f1f; }
+  .row svg { width: 36px; height: 36px; }
+  .word { font-size: 22px; font-weight: 500; letter-spacing: 0.16em; color: #e8e4d8; }
+  .label { font-size: 11px; color: #666; letter-spacing: 0.1em; text-transform: uppercase; }
+  .name { font-size: 13px; color: #d4a857; margin-bottom: 4px; letter-spacing: 0.08em; }
+  .desc { font-size: 11px; color: #777; line-height: 1.6; margin-top: 8px; }
+  .light-row { background: #e8e4d8; margin-top: 16px; padding: 16px 24px; display: flex; align-items: center; gap: 16px; }
+  .light-row svg { width: 36px; height: 36px; filter: invert(1) hue-rotate(180deg); }
+  .light-row .word { color: #0a0a0a; }
+</style>
+</head>
+<body>
+  <h1>axis · logo concepts</h1>
+  <div class="sub">navigation × margin accretion — three directions</div>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="label">01</div>
+      <div class="name">compass</div>
+      <div class="mark">
+        <object data="axis-01-compass.svg" type="image/svg+xml"></object>
+      </div>
+      <div class="row">
+        <object data="axis-01-compass.svg" type="image/svg+xml"></object>
+        <span class="word">AXIS</span>
+      </div>
+      <div class="desc">Crosshair as bearings, gold arc as accreting margin in the upper-right quadrant — the "growth" direction.</div>
+    </div>
+
+    <div class="card">
+      <div class="label">02</div>
+      <div class="name">letterform</div>
+      <div class="mark">
+        <object data="axis-02-letterform.svg" type="image/svg+xml"></object>
+      </div>
+      <div class="row">
+        <object data="axis-02-letterform.svg" type="image/svg+xml"></object>
+        <span class="word">AXIS</span>
+      </div>
+      <div class="desc">"A" built from coordinate axes meeting at a heading. Crossbar is a rising trend line — margin accretion baked into the letter.</div>
+    </div>
+
+    <div class="card">
+      <div class="label">03</div>
+      <div class="name">cone</div>
+      <div class="mark">
+        <object data="axis-03-cone.svg" type="image/svg+xml"></object>
+      </div>
+      <div class="row">
+        <object data="axis-03-cone.svg" type="image/svg+xml"></object>
+        <span class="word">AXIS</span>
+      </div>
+      <div class="desc">Heading line through a widening cone of accretion bands. Reads as bearing + compounding gains.</div>
+    </div>
+
+  </div>
+</body>
+</html>
